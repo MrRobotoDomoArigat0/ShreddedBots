@@ -1,3 +1,33 @@
+## WHAT'S NEW IN 0.9.1
+Works with Steam Remote Play Together. ShreddedBots no longer opens a
+console window, so Steam can send your friend's input to the game instead
+of holding on "host input is busy". Logs still go to ShreddedBots.log.
+
+The Steam Input fallback (plain keyboard/gamepad if the title screen never
+sees a press) does not run, and is undone if it already ran, while a
+Remote Play session is active, so guest controllers keep using Steam Input.
+
+To use the overlay and Remote Play Together, start the game from Steam with
+this Launch Options line (change the path if your game folder is different):
+
+"C:\Program Files (x86)\Steam\steamapps\common\TMNT\ShreddedBots.exe" %command%
+
+Then press Play in Steam. Double-clicking ShreddedBots.exe still works for
+solo play, but skips the overlay. In F7, turn off the bot in your friend's
+slot, invite them, close the Steam overlay after inviting, and click into
+the game. Steam holds guest input ("Please hold") while the overlay is open.
+
+Bots auto-continue: in Arcade, when a bot runs out of lives and the
+Continue? prompt is shown with continues remaining, the bot chooses Yes
+after a short delay and spends a continue the same way a player would.
+Human players' slots are not changed. If no continues are left, the bot
+does not auto-continue. Story and Survival have no per-player Continue
+prompt and are left as they are.
+
+
+
+
+
 # ShreddedBots 0.8
 
 **CPU teammates for Teenage Mutant Ninja Turtles: Shredder's Revenge (offline local play)**
